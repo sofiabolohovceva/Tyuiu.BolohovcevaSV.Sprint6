@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Tyuiu.BolohovcevaSV.Sprint6.Task1.V18.Lib\Tyuiu.BolohovcevaSV.Sprint6.Task1.V18.Lib.csproj" />
+    <ProjectReference Include="..\Tyuiu.BolohovcevaSV.Sprint6.Task2.V5.Lib\Tyuiu.BolohovcevaSV.Sprint6.Task2.V5.Lib.csproj" />
   </ItemGroup>
 
   <ItemGroup>

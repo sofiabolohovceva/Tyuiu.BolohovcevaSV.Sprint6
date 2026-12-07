@@ -21,7 +21,7 @@ namespace Tyuiu.BolohovcevaSV.Sprint6.Task1.V18.Test
                 41.05,
                 27.96,
                 15.48,
-                1.00,
+                0.00,
                 -13.06,
                 -28.16,
                 -42.96,
