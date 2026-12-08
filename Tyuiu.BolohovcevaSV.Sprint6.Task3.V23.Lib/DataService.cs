@@ -8,7 +8,6 @@ namespace Tyuiu.BolohovcevaSV.Sprint6.Task3.V23.Lib
         public int[,] Calculate(int[,] matrix)
         {
             int rows = matrix.GetUpperBound(0) + 1;
-            int columns = matrix.Length / rows;
 
             for (int i = 0; i < rows - 1; i++)
             {
@@ -16,12 +15,9 @@ namespace Tyuiu.BolohovcevaSV.Sprint6.Task3.V23.Lib
                 {
                     if (matrix[j, 1] > matrix[j + 1, 1])
                     {
-                        for (int k = 0; k < columns; k++)
-                        {
-                            int temp = matrix[j, k];
-                            matrix[j, k] = matrix[j + 1, k];
-                            matrix[j + 1, k] = temp;
-                        }
+                        int temp = matrix[j, 1];
+                        matrix[j, 1] = matrix[j + 1, 1];
+                        matrix[j + 1, 1] = temp;
                     }
                 }
             }
