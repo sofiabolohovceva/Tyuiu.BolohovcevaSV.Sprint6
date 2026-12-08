@@ -12,6 +12,6 @@
   <Folder Name="/Task2/">
     <Project Path="Tyuiu.BolohovcevaSV.Sprint6.Task2.V5.Lib/Tyuiu.BolohovcevaSV.Sprint6.Task2.V5.Lib.csproj" Id="60db183e-80b4-44e6-955f-4cce4b721d3d" />
     <Project Path="Tyuiu.BolohovcevaSV.Sprint6.Task2.V5.Test/Tyuiu.BolohovcevaSV.Sprint6.Task2.V5.Test.csproj" Id="38ad60db-a3cf-4343-bb4e-e076c02d030a" />
-    <Project Path="Tyuiu.BolohovtsevaSV.Sprint6.Task2.V5/Tyuiu.BolohovcevaSV.Sprint6.Task2.V5.csproj" Id="b7e857aa-355e-42c9-86b5-91a2eb678b3d" />
   </Folder>
+  <Project Path="Tyuiu.BolohovcevaSV.Sprint6.Task2.V5/Tyuiu.BolohovcevaSV.Sprint6.Task2.V5.csproj" />
 </Solution>
